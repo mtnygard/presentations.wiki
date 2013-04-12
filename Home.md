@@ -22,7 +22,6 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 * [[Architecting for Scale]]
 * [[Cooperating When the Fur Flies]]
 * [[Disband the Deployment Army]]
-* [[Maximizing Site Capacity]]
 * [[Request Path Mapping]]
 
 # Theory and Practice of Data
