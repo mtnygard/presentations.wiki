@@ -1,3 +1,5 @@
+## Abstract
+
 Why is it impossible to find a decent used car?
 
 The economic theory of “asymmetric information” shows us what happens to a market in which one party holds important information about the quality of the goods or services. Health insurance is another market where the parties each hold significant information. We will examine what happens in these markets as a result of that asymmetric information.
