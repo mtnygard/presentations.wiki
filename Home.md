@@ -7,6 +7,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 # Workshops
 
 * [[Production Ready Software]]
+* [[Systems Thinking and Methods]]
 
 # Architecture & Design Talks
 
@@ -16,6 +17,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 * [[Reliability Engineering Matters]]
 * [[Robust Performance of Complex Systems]]
 * [[Three Lightweight Architecture Models]]
+* [[Manueverable Architecture]]
 
 # Operations Talks
 
