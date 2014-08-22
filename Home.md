@@ -4,6 +4,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 
 * [[Whence Complexity?]]
 * [[The Day After Tomorrow]]
+* [[Creeping Featuritis, Card Myopia, and Jenga Architecture]]
 
 # Workshops
 
