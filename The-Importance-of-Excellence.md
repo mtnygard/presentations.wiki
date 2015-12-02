@@ -1,0 +1,1 @@
+Is "good enough" really good enough? Not remotely. If you want your organization to succeed in the short, medium, and long term, you must pursue excellence in engineering and architecture. Let's talk about the fundamentals that produce excellence... it's about much more than just finding high-paid developers.
