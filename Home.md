@@ -2,6 +2,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 
 # Keynotes
 
+* [[The Importance of Excellence]]
 * [[Whence Complexity?]]
 * [[The Day After Tomorrow]]
 * [[Creeping Featuritis, Card Myopia, and Jenga Architecture]]
