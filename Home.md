@@ -23,6 +23,10 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 * [[Three Lightweight Architecture Models]]
 * [[Manueverable Architecture]]
 
+# Organizations and Humans
+
+* [[In Search Of...]]
+
 # Operations Talks
 
 * [[Architecting for Scale]]
