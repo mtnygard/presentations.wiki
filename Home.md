@@ -25,7 +25,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 
 # Organizations and Humans
 
-* [[In Search Of...]]
+* [[Tempo, Maneuverability, and Initiative]]
 
 # Operations Talks
 
