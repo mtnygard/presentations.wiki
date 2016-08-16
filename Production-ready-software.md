@@ -8,7 +8,7 @@ Intermediate.
 
 ## Who Should Attend
 
-Architects and designers who build systems on the web.
+Architects and developers who build systems on the web.
 
 ## What You Will Learn
 
