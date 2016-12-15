@@ -1,13 +1,12 @@
-h1. Prerequisite knowledge
+# Prerequisite knowledge
 
 Familiarity with basic architecture principles, such as system boundary and separation of concerns
 
-
-h1. Materials or downloads needed in advance
+# Materials or downloads needed in advance
 
 A laptop with some diagramming software (Visio or OmniGraffle are preferred)
 
-h1. What you'll learn
+# What you'll learn
 
 * Learn how to design systems that can evolve over time in the face of technological and business change
 * Understand when the “single system of record” pattern applies and when it does not
@@ -18,7 +17,7 @@ h1. What you'll learn
 * Learn how to build systems in simpler pieces that can be recombined and recomposed to enable new business capabilities, all without running afoul of YAGNI
 * Know why aiming for the “end state” never works and what to do about it
 
-h1. Description
+# Description
 
 Architecture plans in enterprises tend to resemble late-night infomercials. First, you see a person or system that seems incapable of survival—a situation that can be immediately rectified if you just buy into the product. (One popular infomercial shows incompetent people mangling tomatoes transitioning into Ginsu-wielding sous chefs; the architecture pitch starts with hideous complexity then moves to clean orthogonal box diagrams.) Operators are always standing by.
 
@@ -30,11 +29,11 @@ Michael Nygard demonstrates how to design and architect systems that admit chang
 
 This workshop includes both teaching and hands-on design sessions. Design sessions will be paper and whiteboard work in small groups. You’ll work on real problems drawn from a variety of industries. If you’re a developer or architect working with medium to large architectures and building applications in the context of existing systems or transitioning to new systems, this is the tutorial for you.
 
-h1. Outline
+# Outline
 
-h2. Day 1
+## Day 1
 
-Foundations
+*Foundations*
 
 * Information hiding
 * Decision hiding
@@ -58,34 +57,34 @@ Foundations
 * Layers redux
 * Hexagonal architecture
 
-h2. Day 2
+## Day 2
 
-* Living in complex systems
+*Living in complex systems*
 
-   * Organizations as complex systems
-   * Local viewpoints
-   * Local optimization, global deoptimization
-   * Second-order effects, the law of unintended consequences
+* Organizations as complex systems
+* Local viewpoints
+* Local optimization, global deoptimization
+* Second-order effects, the law of unintended consequences
 
-* Team-scale autonomy
-   * Safety in systems
-   * Independent action
-   * “Without permission”
+*Team-scale autonomy*
+* Safety in systems
+* Independent action
+* “Without permission”
 
-* Evolutionary architectures
-   * Microservices
-   * Message-driven systems
-   * Microkernels
+*Evolutionary architectures*
+* Microservices
+* Message-driven systems
+* Microkernels
 
-* Information architecture
-   * Identifiers and their many issues
-   * Single system of record
-   * Augment upstream
-   * Contextualize downstream
-   * Pluralism
-   * Open-world systems
+*Information architecture*
+* Identifiers and their many issues
+* Single system of record
+* Augment upstream
+* Contextualize downstream
+* Pluralism
+* Open-world systems
 
-* High-leverage architecture
-   * Data/metadata unification
-   * Rules-based systems
-   * Generalized minimalism
+*High-leverage architecture*
+* Data/metadata unification
+* Rules-based systems
+* Generalized minimalism
