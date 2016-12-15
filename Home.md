@@ -12,6 +12,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 * [[Production Ready Software]]
 * [[Systems Thinking and Methods]]
 * [[Systems Thinking and Methods, Half day]]
+* [[Architecture Without an End State]]
 
 # Architecture & Design Talks
 
