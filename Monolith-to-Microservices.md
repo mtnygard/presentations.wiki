@@ -50,3 +50,9 @@ This workshop includes both teaching and hands-on design sessions. Design sessio
    * Data/metadata unification
    * Rules-based systems
    * Generalized minimalism
+
+# Availability
+
+Public workshops will be announced shortly.
+
+To book a private workshop, contact Michael Nygard at michael.nygard@n6consulting.com.
