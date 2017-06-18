@@ -28,8 +28,7 @@ This workshop includes both teaching and hands-on design sessions. Design sessio
 
 # Topics
 
-*Foundations*
-
+* Foundations
 * Monitoring and debugging
 * Decision hiding
 * Separation of concerns
