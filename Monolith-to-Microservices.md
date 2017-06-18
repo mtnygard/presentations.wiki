@@ -34,6 +34,11 @@ This workshop includes both teaching and hands-on design sessions. Design sessio
 * Monitoring and debugging
 * Decision hiding
 * Separation of concerns
+* Stability patterns
+   * Circuit breaker
+   * Bulkheads
+   * Timeouts
+   * Decoupling middleware
 * Architectural styles
    * Request/response
    * Message-based
