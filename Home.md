@@ -2,6 +2,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 
 # Keynotes
 
+* [[Uncoupling]]
 * [[The Importance of Excellence]]
 * [[Whence Complexity?]]
 * [[The Day After Tomorrow]]
