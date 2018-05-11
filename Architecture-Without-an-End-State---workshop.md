@@ -4,7 +4,7 @@ Familiarity with basic architecture principles, such as system boundary and sepa
 
 # Materials or downloads needed in advance
 
-A laptop with some diagramming software (Visio or OmniGraffle are preferred)
+A laptop with some diagramming software is helpful.
 
 # What you'll learn
 
