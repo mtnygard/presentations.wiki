@@ -15,6 +15,10 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 * [[Systems Thinking and Methods, Half day]]
 * [[Architecture Without an End State - workshop]]
 
+# Design and Implementation
+
+* [[Grinding the Java Monolith]]
+
 # Architecture & Design Talks
 
 * [[Architecture Without an End State]]
