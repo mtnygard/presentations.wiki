@@ -17,7 +17,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 
 # Design and Implementation
 
-* [[Grinding the Java Monolith]]
+* [[Grinding the Monolith]]
 
 # Architecture & Design Talks
 
