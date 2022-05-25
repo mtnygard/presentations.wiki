@@ -1,4 +1,4 @@
-This wiki is a catalog of presentations created and delivered by [Michael Nygard](http://www.michaelnygard.com). [Contact me](mailto:mtnygard@thinkrelevance.com) if you would like to schedule a presentation at your company or event.
+This wiki is a catalog of presentations created and delivered by [Michael Nygard](http://www.michaelnygard.com). [Contact me](mailto:mtnygard@gmail.com) if you would like to schedule a presentation at your company or event.
 
 # Keynotes
 
