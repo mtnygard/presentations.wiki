@@ -19,6 +19,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 # Design and Implementation
 
 * [[Grinding the Monolith]]
+* [[Lessons Learned Building Developer Platforms]]
 
 # Architecture & Design Talks
 
