@@ -1,0 +1,3 @@
+Everybody wants to have one. Every developer wants to build one. But the majority of developer platforms will never be worth the investment. Many of them will make life worse for the very developers who they're meant to serve.
+
+Michael will talk about lessons he learned building developer platforms in multi-cloud, hybrid, and single-cloud structures. You'll learn why we set out to build a platform for enablement but ended up creating a platform for enforcement and why delamination might be the key to success. You'll also hear about some important prerequisites that you might be missing.
