@@ -2,6 +2,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 
 # Keynotes
 
+* [[Developer Productivity in the Age of AI]]
 * [[Uncoupling]]
 * [[The Killer C's]]
 * [[The Importance of Excellence]]
