@@ -1,0 +1,3 @@
+You might have heard that AIs can write code now. There's been just a little bit of buzz about that. You could say that people have _opinions_, to put it mildly. Silicon Valley startups love to talk about disruption, but this is the real thing and it might be the most disruptive change in our lifetimes.
+
+What happens to the role of the software engineer in the age of AI? Should you fire them all and replace them with AI code generators? Let's separate the smoke from the fire. We will discuss the role of developer experience, productivity, architecture, and how your company can make the most of this disruption.
