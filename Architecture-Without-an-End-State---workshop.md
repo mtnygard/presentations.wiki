@@ -17,6 +17,10 @@ A laptop with some diagramming software is helpful.
 * Learn how to build systems in simpler pieces that can be recombined and recomposed to enable new business capabilities, all without running afoul of YAGNI
 * Know why aiming for the “end state” never works and what to do about it
 
+# Duration
+
+One day
+
 # Description
 
 Architecture plans in enterprises tend to resemble late-night infomercials. First, you see a person or system that seems incapable of survival—a situation that can be immediately rectified if you just buy into the product. (One popular infomercial shows incompetent people mangling tomatoes transitioning into Ginsu-wielding sous chefs; the architecture pitch starts with hideous complexity then moves to clean orthogonal box diagrams.) Operators are always standing by.
@@ -40,51 +44,24 @@ This workshop includes both teaching and hands-on design sessions. Design sessio
 * Separation of concerns
 * Architectural styles
 * Architectural patterns
-   * Layers
-   * Pipes and filters
-   * Broker
-   * Proxy
-   * Components and glue
-   * Interpreter
-   * Microkernel
-   * Event stream/CQRS
-   * Command
-   * Application architecture
-
-* Consumer-driven contracts
 * Segregated interfaces
-* Bounded context
-* Layers redux
+* Bounded contexts
 * Hexagonal architecture
 
-## Day 2
+*Organization dynamics*
 
-*Living in complex systems*
-
-* Organizations as complex systems
 * Local viewpoints
 * Local optimization, global deoptimization
 * Second-order effects, the law of unintended consequences
 
 *Team-scale autonomy*
-* Safety in systems
-* Independent action
-* “Without permission”
 
-*Evolutionary architectures*
-* Microservices
-* Message-driven systems
-* Microkernels
+* Safety in systems
+* Enabling independent actions
+* Architecture that promotes autonomy
 
 *Information architecture*
-* Identifiers and their many issues
-* Single system of record
-* Augment upstream
-* Contextualize downstream
-* Pluralism
-* Open-world systems
 
-*High-leverage architecture*
-* Data/metadata unification
-* Rules-based systems
-* Generalized minimalism
+* Entities and identifiers
+* Single system of record vs federated systems
+* Open-world vs closed-world systems
