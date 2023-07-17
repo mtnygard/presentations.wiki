@@ -34,6 +34,7 @@ This wiki is a catalog of presentations created and delivered by [Michael Nygard
 
 # Organizations and Humans
 
+* [[Things They Don't Tell You About Being a Tech Leader]]
 * [[Tempo, Maneuverability, and Initiative]]
 
 # Operations Talks
