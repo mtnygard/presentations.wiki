@@ -1,21 +1,13 @@
-# Prerequisite knowledge
-
-Familiarity with basic architecture principles, such as system boundary and separation of concerns
-
-# Materials or downloads needed in advance
-
-A laptop with some diagramming software is helpful.
-
 # What you'll learn
 
+* Know why aiming for the “end state” never works and what to do about it
 * Learn how to design systems that can evolve over time in the face of technological and business change
 * Understand when the “single system of record” pattern applies and when it does not
 * Learn how to combine microservices with legacy systems
-* Learn to make your systems glide smoothly from web to mobile to chat apps
-* Find new ways to separate concerns for better information hiding
+* Learn to make your systems adapt to changing demands
+* Find ways to separate concerns for better information hiding
 * Learn about ways to isolate information to allow independent change
-* Learn how to build systems in simpler pieces that can be recombined and recomposed to enable new business capabilities, all without running afoul of YAGNI
-* Know why aiming for the “end state” never works and what to do about it
+* Learn how to build systems in simpler pieces that enable dynamic composition
 
 # Duration
 
