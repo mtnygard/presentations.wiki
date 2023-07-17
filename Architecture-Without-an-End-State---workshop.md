@@ -25,9 +25,7 @@ Michael Nygard demonstrates how to design and architect systems that admit chang
 
 This workshop includes both teaching and hands-on design sessions. Design sessions will be paper and whiteboard work in small groups. You’ll work on real problems drawn from a variety of industries. If you’re a developer or architect working with medium to large architectures and building applications in the context of existing systems or transitioning to new systems, this is the tutorial for you.
 
-# Outline
-
-## Day 1
+# Topics Covered
 
 *Foundations*
 
